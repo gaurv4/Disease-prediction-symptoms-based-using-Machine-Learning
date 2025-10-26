@@ -1,0 +1,380 @@
+{
+  "Fungal infection": {
+    "description": "A skin infection caused by fungi, leading to itching, redness, and peeling. Common in warm, moist areas of the body.",
+    "symptoms": ["itching", "skin_rash", "nodal_skin_eruptions", "dischromic_patches"],
+    "causes": ["Fungal spores in warm, humid environments", "Weakened immune system", "Poor hygiene"],
+    "treatment": ["Antifungal creams (clotrimazole, miconazole)", "Oral antifungal medications for severe cases", "Keep skin dry and clean"],
+    "prevention": ["Keep skin dry", "Wear breathable clothing", "Avoid sharing personal items"],
+    "urgency": "Low",
+    "severity": "Mild"
+  },
+  "Allergy": {
+    "description": "An immune system reaction to substances that are usually harmless, causing various symptoms depending on the allergen.",
+    "symptoms": ["continuous_sneezing", "shivering", "chills", "watering_from_eyes"],
+    "causes": ["Pollen, dust mites, pet dander", "Certain foods", "Insect stings", "Medications"],
+    "treatment": ["Antihistamines", "Avoid triggers", "Nasal corticosteroids for severe cases"],
+    "prevention": ["Identify and avoid allergens", "Use air purifiers", "Regular cleaning"],
+    "urgency": "Low to Medium",
+    "severity": "Mild to Moderate"
+  },
+  "GERD": {
+    "description": "Gastroesophageal reflux disease where stomach acid flows back into the esophagus, causing heartburn and discomfort.",
+    "symptoms": ["stomach_pain", "acidity", "ulcers_on_tongue", "vomiting", "cough", "chest_pain"],
+    "causes": ["Weakened lower esophageal sphincter", "Hiatal hernia", "Obesity", "Pregnancy"],
+    "treatment": ["Antacids", "H2 blockers", "Proton pump inhibitors", "Lifestyle changes"],
+    "prevention": ["Eat smaller meals", "Avoid lying down after eating", "Lose weight if overweight"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Chronic cholestasis": {
+    "description": "A liver condition that impairs bile flow, leading to toxin buildup and various symptoms.",
+    "symptoms": ["itching", "vomiting", "yellowish_skin", "nausea", "loss_of_appetite", "abdominal_pain"],
+    "causes": ["Liver diseases", "Bile duct obstruction", "Genetic disorders", "Certain medications"],
+    "treatment": ["Ursodeoxycholic acid", "Cholestyramine for itching", "Treat underlying cause"],
+    "prevention": ["Avoid hepatotoxic substances", "Regular medical check-ups"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Drug Reaction": {
+    "description": "An unwanted effect caused by medication, ranging from mild rashes to severe allergic reactions.",
+    "symptoms": ["itching", "skin_rash", "stomach_pain", "burning_micturition", "spotting_urination"],
+    "causes": ["Allergic reaction to medication", "Side effects", "Drug interactions"],
+    "treatment": ["Stop the offending medication", "Antihistamines", "Corticosteroids for severe cases"],
+    "prevention": ["Inform doctors of allergies", "Start with low doses", "Monitor for reactions"],
+    "urgency": "High",
+    "severity": "Mild to Severe"
+  },
+  "Peptic ulcer disease": {
+    "description": "Painful sores in the stomach lining or duodenum, often caused by H. pylori infection or NSAIDs.",
+    "symptoms": ["vomiting", "indigestion", "loss_of_appetite", "abdominal_pain", "passage_of_gases"],
+    "causes": ["H. pylori infection", "NSAID use", "Stress", "Smoking"],
+    "treatment": ["Antibiotics for H. pylori", "Proton pump inhibitors", "Avoid NSAIDs"],
+    "prevention": ["Avoid smoking", "Limit NSAID use", "Manage stress"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Diabetes": {
+    "description": "A metabolic disorder characterized by high blood sugar levels due to insulin deficiency or resistance.",
+    "symptoms": ["fatigue", "weight_loss", "restlessness", "lethargy", "irregular_sugar_level", "blurred_and_distorted_vision"],
+    "causes": ["Type 1: Autoimmune destruction of insulin-producing cells", "Type 2: Insulin resistance", "Genetic factors"],
+    "treatment": ["Insulin therapy", "Oral medications", "Diet and exercise", "Blood sugar monitoring"],
+    "prevention": ["Maintain healthy weight", "Regular exercise", "Balanced diet"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Gastroenteritis": {
+    "description": "Inflammation of the stomach and intestines, commonly known as stomach flu, causing diarrhea and vomiting.",
+    "symptoms": ["vomiting", "sunken_eyes", "dehydration", "diarrhoea"],
+    "causes": ["Viral infections (norovirus, rotavirus)", "Bacterial infections", "Parasitic infections", "Food poisoning"],
+    "treatment": ["Oral rehydration solutions", "Rest", "Antibiotics only for bacterial causes"],
+    "prevention": ["Hand washing", "Safe food preparation", "Vaccination"],
+    "urgency": "Medium",
+    "severity": "Mild to Moderate"
+  },
+  "Hypertension": {
+    "description": "High blood pressure that can lead to serious health problems if untreated.",
+    "symptoms": ["headache", "chest_pain", "dizziness", "loss_of_balance", "lack_of_concentration"],
+    "causes": ["Genetics", "Unhealthy diet", "Lack of exercise", "Stress", "Obesity"],
+    "treatment": ["Lifestyle changes", "Medications (ACE inhibitors, beta-blockers)", "Regular monitoring"],
+    "prevention": ["Healthy diet", "Regular exercise", "Stress management", "Limit salt intake"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Migraine": {
+    "description": "A neurological condition characterized by intense, debilitating headaches often accompanied by nausea and sensitivity to light.",
+    "symptoms": ["acidity", "indigestion", "headache", "blurred_and_distorted_vision", "excessive_hunger", "stiff_neck", "depression"],
+    "causes": ["Genetic factors", "Hormonal changes", "Environmental triggers", "Stress"],
+    "treatment": ["Pain relievers", "Triptans", "Preventive medications", "Lifestyle changes"],
+    "prevention": ["Identify triggers", "Regular sleep schedule", "Stress management"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Bronchial Asthma": {
+    "description": "A chronic respiratory condition causing inflammation and narrowing of the airways, leading to breathing difficulties.",
+    "symptoms": ["fatigue", "cough", "high_fever", "breathlessness", "family_history", "mucoid_sputum"],
+    "causes": ["Genetic predisposition", "Environmental allergens", "Air pollution", "Respiratory infections"],
+    "treatment": ["Inhaled corticosteroids", "Bronchodilators", "Avoid triggers", "Allergy management"],
+    "prevention": ["Avoid allergens", "Regular exercise", "Maintain healthy weight"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Jaundice": {
+    "description": "Yellowing of the skin and eyes due to high bilirubin levels, often indicating liver problems.",
+    "symptoms": ["itching", "vomiting", "fatigue", "weight_loss", "high_fever", "yellowish_skin"],
+    "causes": ["Liver diseases", "Bile duct obstruction", "Hemolytic anemia", "Certain medications"],
+    "treatment": ["Treat underlying cause", "Phototherapy for newborns", "Medications to reduce bilirubin"],
+    "prevention": ["Vaccination against hepatitis", "Safe blood transfusions"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Malaria": {
+    "description": "A mosquito-borne infectious disease caused by Plasmodium parasites, characterized by fever and flu-like symptoms.",
+    "symptoms": ["chills", "vomiting", "high_fever", "sweating", "headache", "nausea", "muscle_pain"],
+    "causes": ["Plasmodium parasites transmitted by Anopheles mosquitoes"],
+    "treatment": ["Antimalarial medications (chloroquine, artemisinin)", "Supportive care"],
+    "prevention": ["Mosquito nets", "Insect repellents", "Malaria prophylaxis when traveling"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "Pneumonia": {
+    "description": "Inflammation of the air sacs in the lungs, usually caused by infection, leading to cough and difficulty breathing.",
+    "symptoms": ["chills", "fatigue", "cough", "high_fever", "breathlessness", "sweating", "malaise", "chest_pain", "fast_heart_rate"],
+    "causes": ["Bacterial infection (Streptococcus pneumoniae)", "Viral infection", "Fungal infection"],
+    "treatment": ["Antibiotics for bacterial pneumonia", "Antiviral medications", "Rest and fluids"],
+    "prevention": ["Vaccination", "Good hygiene", "Avoid smoking"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "Tuberculosis": {
+    "description": "A bacterial infection caused by Mycobacterium tuberculosis, primarily affecting the lungs.",
+    "symptoms": ["chills", "vomiting", "fatigue", "weight_loss", "cough", "high_fever", "breathlessness", "sweating", "loss_of_appetite", "mild_fever"],
+    "causes": ["Mycobacterium tuberculosis bacteria", "Weakened immune system"],
+    "treatment": ["Antibiotic regimen (isoniazid, rifampin)", "Long-term treatment (6-9 months)"],
+    "prevention": ["BCG vaccination", "TB screening", "Infection control measures"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "Typhoid": {
+    "description": "A bacterial infection caused by Salmonella typhi, spread through contaminated food and water.",
+    "symptoms": ["chills", "vomiting", "fatigue", "high_fever", "headache", "nausea", "constipation", "abdominal_pain"],
+    "causes": ["Salmonella typhi bacteria from contaminated food/water"],
+    "treatment": ["Antibiotics (ciprofloxacin, azithromycin)", "Fluid replacement"],
+    "prevention": ["Safe water and food", "Vaccination", "Good hygiene"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "Dengue": {
+    "description": "A mosquito-borne viral infection causing flu-like symptoms and potentially severe complications.",
+    "symptoms": ["skin_rash", "chills", "joint_pain", "vomiting", "fatigue", "high_fever", "headache", "nausea", "loss_of_appetite", "pain_behind_the_eyes"],
+    "causes": ["Dengue virus transmitted by Aedes mosquitoes"],
+    "treatment": ["Supportive care", "Pain relievers", "Fluid replacement", "Monitor for complications"],
+    "prevention": ["Mosquito control", "Use repellents", "Wear protective clothing"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Covid-19": {
+    "description": "A respiratory illness caused by SARS-CoV-2 virus, ranging from mild symptoms to severe respiratory failure.",
+    "symptoms": ["fatigue", "cough", "high_fever", "breathlessness", "sweating", "loss_of_appetite", "mild_fever", "chest_pain"],
+    "causes": ["SARS-CoV-2 virus"],
+    "treatment": ["Supportive care", "Antiviral medications", "Vaccination"],
+    "prevention": ["Vaccination", "Mask wearing", "Social distancing", "Hand hygiene"],
+    "urgency": "High",
+    "severity": "Mild to Severe"
+  },
+  "Common Cold": {
+    "description": "A viral infection of the upper respiratory tract, causing runny nose, sore throat, and cough.",
+    "symptoms": ["continuous_sneezing", "chills", "fatigue", "cough", "high_fever", "headache", "swelled_lymph_nodes", "malaise", "phlegm", "throat_irritation", "redness_of_eyes", "sinus_pressure", "runny_nose", "congestion", "chest_pain", "loss_of_smell", "muscle_pain"],
+    "causes": ["Various viruses (rhinovirus, coronavirus)", "Exposure to infected persons"],
+    "treatment": ["Rest", "Fluids", "Over-the-counter medications for symptoms"],
+    "prevention": ["Hand washing", "Avoid touching face", "Stay away from sick people"],
+    "urgency": "Low",
+    "severity": "Mild"
+  },
+  "Heart Disease": {
+    "description": "A range of conditions affecting the heart, including coronary artery disease and heart failure.",
+    "symptoms": ["vomiting", "breathlessness", "sweating", "chest_pain"],
+    "causes": ["Atherosclerosis", "High blood pressure", "Diabetes", "Smoking", "Family history"],
+    "treatment": ["Medications", "Lifestyle changes", "Surgical procedures", "Cardiac rehabilitation"],
+    "prevention": ["Healthy diet", "Regular exercise", "No smoking", "Blood pressure control"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "Arthritis": {
+    "description": "Inflammation of the joints causing pain and stiffness, affecting mobility and quality of life.",
+    "symptoms": ["joint_pain", "neck_pain", "knee_pain", "hip_joint_pain", "swelling_joints", "painful_walking", "movement_stiffness"],
+    "causes": ["Osteoarthritis", "Rheumatoid arthritis", "Gout", "Autoimmune disorders"],
+    "treatment": ["Pain relievers", "Anti-inflammatory medications", "Physical therapy", "Joint replacement"],
+    "prevention": ["Maintain healthy weight", "Regular exercise", "Protect joints during activities"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Paralysis (brain hemorrhage)": {
+    "description": "Loss of muscle function due to brain injury or stroke, affecting movement and sensation.",
+    "symptoms": ["weakness_of_one_body_side", "altered_sensorium"],
+    "causes": ["Stroke", "Brain injury", "Neurological disorders"],
+    "treatment": ["Emergency medical care", "Rehabilitation therapy", "Medications"],
+    "prevention": ["Control blood pressure", "Healthy lifestyle", "Regular medical check-ups"],
+    "urgency": "Critical",
+    "severity": "Severe"
+  },
+  "Hypothyroidism": {
+    "description": "Underactive thyroid gland leading to slowed metabolism and various symptoms.",
+    "symptoms": ["fatigue", "weight_gain", "cold_hands_and_feets", "mood_swings", "lethargy", "dizziness", "puffy_face_and_eyes", "enlarged_thyroid", "brittle_nails", "swollen_extremeties", "depression", "irritability", "abnormal_menstruation"],
+    "causes": ["Autoimmune disease (Hashimoto's)", "Iodine deficiency", "Thyroid surgery"],
+    "treatment": ["Thyroid hormone replacement", "Regular monitoring"],
+    "prevention": ["Iodine-rich diet", "Regular thyroid function tests"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Hyperthyroidism": {
+    "description": "Overactive thyroid gland causing increased metabolism and related symptoms.",
+    "symptoms": ["fatigue", "mood_swings", "weight_loss", "restlessness", "sweating", "diarrhoea", "fast_heart_rate", "excessive_hunger", "muscle_weakness", "irritability", "abnormal_menstruation"],
+    "causes": ["Graves' disease", "Thyroid nodules", "Excess thyroid hormone medication"],
+    "treatment": ["Antithyroid medications", "Radioactive iodine", "Thyroid surgery"],
+    "prevention": ["Regular thyroid monitoring", "Avoid excess iodine"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Varicose veins": {
+    "description": "Enlarged, twisted veins usually in the legs, caused by weakened valves and vein walls.",
+    "symptoms": ["fatigue", "cramps", "bruising", "obesity", "swollen_legs", "swollen_blood_vessels", "prominent_veins_on_calf"],
+    "causes": ["Weakened vein valves", "Age", "Pregnancy", "Obesity", "Prolonged standing"],
+    "treatment": ["Compression stockings", "Exercise", "Sclerotherapy", "Laser treatment"],
+    "prevention": ["Regular exercise", "Maintain healthy weight", "Avoid prolonged standing"],
+    "urgency": "Low",
+    "severity": "Mild"
+  },
+  "Cervical spondylosis": {
+    "description": "Age-related wear and tear of the cervical spine, causing neck pain and stiffness.",
+    "symptoms": ["back_pain", "weakness_in_limbs", "neck_pain", "dizziness", "loss_of_balance"],
+    "causes": ["Age-related degeneration", "Poor posture", "Repetitive neck movements"],
+    "treatment": ["Physical therapy", "Pain medications", "Neck exercises", "Ergonomic adjustments"],
+    "prevention": ["Good posture", "Regular exercise", "Ergonomic workspace"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Chicken pox": {
+    "description": "A highly contagious viral infection causing itchy rash and flu-like symptoms.",
+    "symptoms": ["itching", "skin_rash", "fatigue", "lethargy", "high_fever", "headache", "loss_of_appetite", "mild_fever", "swelled_lymph_nodes", "malaise", "red_spots_over_body"],
+    "causes": ["Varicella-zoster virus"],
+    "treatment": ["Antiviral medications", "Calamine lotion for itching", "Rest and fluids"],
+    "prevention": ["Varicella vaccine", "Avoid contact with infected persons"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Psoriasis": {
+    "description": "A chronic autoimmune skin condition causing red, scaly patches on the skin.",
+    "symptoms": ["skin_rash", "joint_pain", "skin_peeling", "silver_like_dusting", "small_dents_in_nails", "inflammatory_nails"],
+    "causes": ["Autoimmune disorder", "Genetic factors", "Environmental triggers"],
+    "treatment": ["Topical treatments", "Light therapy", "Systemic medications"],
+    "prevention": ["Moisturize skin", "Avoid triggers", "Stress management"],
+    "urgency": "Low",
+    "severity": "Mild to Moderate"
+  },
+  "Impetigo": {
+    "description": "A highly contagious bacterial skin infection causing red sores and blisters.",
+    "symptoms": ["skin_rash", "high_fever", "blister", "red_sore_around_nose", "yellow_crust_ooze"],
+    "causes": ["Staphylococcus or Streptococcus bacteria"],
+    "treatment": ["Antibiotic ointments", "Oral antibiotics for severe cases"],
+    "prevention": ["Good hygiene", "Cover sores", "Avoid sharing personal items"],
+    "urgency": "Medium",
+    "severity": "Mild to Moderate"
+  },
+  "Hepatitis A": {
+    "description": "A viral infection causing liver inflammation, transmitted through contaminated food or water.",
+    "symptoms": ["joint_pain", "vomiting", "yellowish_skin", "dark_urine", "nausea", "loss_of_appetite", "abdominal_pain", "diarrhoea", "mild_fever", "yellowing_of_eyes", "muscle_pain"],
+    "causes": ["Hepatitis A virus"],
+    "treatment": ["Supportive care", "Rest", "Adequate nutrition"],
+    "prevention": ["Hepatitis A vaccine", "Safe food and water", "Good hygiene"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Hepatitis B": {
+    "description": "A viral infection causing chronic liver disease, transmitted through blood and bodily fluids.",
+    "symptoms": ["itching", "fatigue", "lethargy", "yellowish_skin", "dark_urine", "loss_of_appetite", "abdominal_pain", "yellowing_of_eyes", "malaise", "receiving_blood_transfusion", "receiving_unsterile_injections"],
+    "causes": ["Hepatitis B virus"],
+    "treatment": ["Antiviral medications", "Liver transplant for severe cases"],
+    "prevention": ["Hepatitis B vaccine", "Safe sex practices", "Avoid sharing needles"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Hepatitis C": {
+    "description": "A viral infection causing chronic liver disease, often asymptomatic in early stages.",
+    "symptoms": ["fatigue", "yellowish_skin", "nausea", "loss_of_appetite", "yellowing_of_eyes", "family_history"],
+    "causes": ["Hepatitis C virus"],
+    "treatment": ["Direct-acting antiviral medications"],
+    "prevention": ["Avoid sharing needles", "Safe sex practices", "Screen blood donations"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Hepatitis D": {
+    "description": "A viral infection that occurs only in people infected with hepatitis B, causing severe liver disease.",
+    "symptoms": ["joint_pain", "vomiting", "fatigue", "yellowish_skin", "dark_urine", "nausea", "loss_of_appetite", "abdominal_pain", "yellowing_of_eyes"],
+    "causes": ["Hepatitis D virus (requires hepatitis B co-infection)"],
+    "treatment": ["Pegylated interferon alpha", "Supportive care"],
+    "prevention": ["Hepatitis B vaccination", "Avoid risk factors for hepatitis B"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "Hepatitis E": {
+    "description": "A viral infection causing acute hepatitis, usually self-limiting but can be severe in pregnant women.",
+    "symptoms": ["joint_pain", "vomiting", "fatigue", "high_fever", "yellowish_skin", "dark_urine", "nausea", "loss_of_appetite", "abdominal_pain", "yellowing_of_eyes", "acute_liver_failure"],
+    "causes": ["Hepatitis E virus"],
+    "treatment": ["Supportive care", "Rest", "Adequate nutrition"],
+    "prevention": ["Safe water and food", "Good hygiene", "Avoid raw or undercooked meat"],
+    "urgency": "High",
+    "severity": "Moderate to Severe"
+  },
+  "Alcoholic hepatitis": {
+    "description": "Liver inflammation caused by excessive alcohol consumption, ranging from mild to life-threatening.",
+    "symptoms": ["vomiting", "yellowish_skin", "abdominal_pain", "swelling_of_stomach", "distention_of_abdomen", "history_of_alcohol_consumption", "fluid_overload"],
+    "causes": ["Chronic excessive alcohol consumption"],
+    "treatment": ["Abstinence from alcohol", "Nutritional support", "Medications for complications"],
+    "prevention": ["Limit alcohol consumption", "Seek help for alcohol dependence"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "(vertigo) Paroymsal  Positional Vertigo": {
+    "description": "A common vestibular disorder causing brief episodes of vertigo triggered by head position changes.",
+    "symptoms": ["vomiting", "headache", "nausea", "spinning_movements", "loss_of_balance", "unsteadiness"],
+    "causes": ["Dislodged inner ear crystals", "Head injury", "Ear infections"],
+    "treatment": ["Epley maneuver", "Vestibular rehabilitation", "Medications for symptoms"],
+    "prevention": ["Be careful with head movements", "Avoid triggers"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "AIDS": {
+    "description": "Acquired Immune Deficiency Syndrome, a chronic condition caused by HIV that weakens the immune system.",
+    "symptoms": ["muscle_wasting", "patches_in_throat", "high_fever", "extra_marital_contacts"],
+    "causes": ["HIV infection"],
+    "treatment": ["Antiretroviral therapy", "Supportive care"],
+    "prevention": ["Safe sex practices", "Avoid sharing needles", "Pre-exposure prophylaxis"],
+    "urgency": "High",
+    "severity": "Severe"
+  },
+  "Acne": {
+    "description": "A common skin condition causing pimples, blackheads, and cysts due to clogged hair follicles.",
+    "symptoms": ["skin_rash", "pus_filled_pimples", "blackheads", "scurring"],
+    "causes": ["Excess sebum production", "Clogged pores", "Bacterial infection", "Hormonal changes"],
+    "treatment": ["Topical treatments", "Oral antibiotics", "Retinoids"],
+    "prevention": ["Gentle cleansing", "Avoid picking at skin", "Healthy diet"],
+    "urgency": "Low",
+    "severity": "Mild"
+  },
+  "Urinary tract infection": {
+    "description": "An infection in any part of the urinary system, most commonly the bladder and urethra.",
+    "symptoms": ["burning_micturition", "bladder_discomfort", "foul_smell_of_urine", "continuous_feel_of_urine"],
+    "causes": ["Bacterial infection (E. coli)", "Sexual activity", "Poor hygiene"],
+    "treatment": ["Antibiotics", "Increased fluid intake", "Urinary analgesics"],
+    "prevention": ["Good hygiene", "Urinate after sex", "Stay hydrated"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Dimorphic hemmorhoids(piles)": {
+    "description": "Swollen veins in the anus and lower rectum, causing discomfort and bleeding.",
+    "symptoms": ["constipation", "pain_during_bowel_movements", "pain_in_anal_region", "bloody_stool", "irritation_in_anus"],
+    "causes": ["Straining during bowel movements", "Chronic constipation", "Pregnancy"],
+    "treatment": ["High-fiber diet", "Stool softeners", "Topical treatments", "Surgical procedures"],
+    "prevention": ["High-fiber diet", "Stay hydrated", "Regular exercise"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Anxiety Disorder": {
+    "description": "A mental health condition characterized by excessive worry and fear that affects daily activities.",
+    "symptoms": ["restlessness", "anxiety", "fatigue", "difficulty concentrating", "irritability", "muscle_tension", "sleep_disturbances"],
+    "causes": ["Genetics", "Brain chemistry", "Stress", "Trauma", "Medical conditions"],
+    "treatment": ["Therapy (CBT)", "Medications (SSRIs, benzodiazepines)", "Lifestyle changes", "Relaxation techniques"],
+    "prevention": ["Stress management", "Regular exercise", "Healthy sleep habits", "Limit caffeine"],
+    "urgency": "Medium",
+    "severity": "Moderate"
+  },
+  "Bronchitis": {
+    "description": "Inflammation of the bronchial tubes, often following a cold or respiratory infection.",
+    "symptoms": ["cough", "mucus_production", "chest_discomfort", "fatigue", "mild_fever", "wheezing"],
+    "causes": ["Viral infection", "Bacterial infection", "Irritants (smoke, pollution)", "Allergies"],
+    "treatment": ["Rest", "Hydration", "Humidifiers", "Cough suppressants", "Bronchodilators"],
+    "prevention": ["Avoid smoke", "Hand washing", "Flu vaccination", "Healthy lifestyle"],
+    "urgency": "Low to Medium",
+    "severity": "Mild to Moderate"
+  }
+}
